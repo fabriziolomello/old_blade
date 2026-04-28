@@ -1,0 +1,78 @@
+/* variables.css — Tokens de diseño centralizados */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&display=swap');
+
+:root {
+  /* Paleta de color */
+  --color-bg:          #1a1008;
+  --color-bg-alt:      #120c05;
+  --color-bg-card:     #221507;
+  --color-cream:       #f5ead8;
+  --color-cream-muted: #d6c4a4;
+  --color-gold:        #c9a84c;
+  --color-gold-light:  #e8c96a;
+  --color-gold-dark:   #9e7d35;
+  --color-brown:       #6b3f1e;
+  --color-brown-light: #8c5428;
+  --color-text:        #f5ead8;
+  --color-text-muted:  #a89070;
+  --color-border:      #3d2810;
+  --color-error:       #c0392b;
+  --color-success:     #27ae60;
+
+  /* Tipografías */
+  --font-serif:  'Playfair Display', Georgia, serif;
+  --font-sans:   'Lato', system-ui, sans-serif;
+
+  /* Tamaños de fuente (escala modular 1.25) */
+  --text-xs:   0.64rem;
+  --text-sm:   0.8rem;
+  --text-base: 1rem;
+  --text-md:   1.25rem;
+  --text-lg:   1.563rem;
+  --text-xl:   1.953rem;
+  --text-2xl:  2.441rem;
+  --text-3xl:  3.052rem;
+  --text-4xl:  3.815rem;
+
+  /* Espaciado */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* Bordes */
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   16px;
+  --radius-full: 9999px;
+
+  /* Sombras */
+  --shadow-sm:  0 1px 3px rgba(0,0,0,0.4);
+  --shadow-md:  0 4px 12px rgba(0,0,0,0.5);
+  --shadow-lg:  0 8px 32px rgba(0,0,0,0.6);
+  --shadow-gold: 0 0 20px rgba(201,168,76,0.15);
+
+  /* Transiciones */
+  --transition-fast:   150ms ease;
+  --transition-base:   300ms ease;
+  --transition-slow:   500ms ease;
+  --transition-crawl:  800ms ease;
+
+  /* Layout */
+  --container-max:  1100px;
+  --container-pad:  clamp(1rem, 5vw, 2rem);
+  --nav-height:     72px;
+
+  /* Texturas CSS */
+  --texture-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+}

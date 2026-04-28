@@ -1,0 +1,163 @@
+/* responsive.css — Breakpoints y ajustes mobile-first */
+
+/* ─── Mobile default está en components.css ─── */
+
+/* ─── sm: 480px ─── */
+@media (min-width: 480px) {
+  .about-values {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery-item:nth-child(3) {
+    grid-column: auto;
+    aspect-ratio: 1;
+  }
+}
+
+/* ─── md: 768px ─── */
+@media (min-width: 768px) {
+  .nav-links {
+    display: flex;
+  }
+
+  .nav-toggle {
+    display: none;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about-values {
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery-item:nth-child(1) {
+    grid-row: span 2;
+  }
+
+  .gallery-item:nth-child(3) {
+    grid-column: auto;
+    aspect-ratio: 1;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .location-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .form-group.full {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ─── lg: 1024px ─── */
+@media (min-width: 1024px) {
+  .about-values {
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid.has-combo {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testimonials-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr 420px;
+    gap: var(--space-20);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto;
+  }
+
+  .gallery-item:nth-child(1) {
+    grid-row: span 2;
+    aspect-ratio: auto;
+  }
+}
+
+/* ─── Menú móvil ─── */
+@media (max-width: 767px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    background: rgba(18, 12, 5, 0.98);
+    backdrop-filter: blur(8px);
+    flex-direction: column;
+    padding: var(--space-8) var(--space-6);
+    gap: var(--space-6);
+    border-bottom: 1px solid var(--color-border);
+    transform: translateY(-110%);
+    transition: transform var(--transition-base);
+    z-index: 99;
+  }
+
+  .nav-links.open {
+    transform: translateY(0);
+  }
+
+  .nav-link {
+    font-size: var(--text-md);
+    padding-block: var(--space-2);
+  }
+
+  .lightbox-prev { left: var(--space-2); }
+  .lightbox-next { right: var(--space-2); }
+
+  .service-card {
+    flex-direction: column;
+  }
+
+  .service-pricing {
+    text-align: left;
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-3);
+  }
+
+  .reservation-form {
+    padding: var(--space-8) var(--space-5);
+  }
+}
+
+/* ─── Print / reduced motion ─── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
